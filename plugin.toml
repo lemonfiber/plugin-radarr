@@ -3,7 +3,7 @@ schema_version = 1
 [plugin]
 id          = "radarr"
 name        = "Radarr"
-version     = "0.19.0"
+version     = "0.19.1"
 description = "Watches for films and fetches them"
 without_it  = "Find and download films yourself"
 upstream    = "https://github.com/Radarr/Radarr"
